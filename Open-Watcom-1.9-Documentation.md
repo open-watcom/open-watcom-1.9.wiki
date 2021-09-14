@@ -1,7 +1,7 @@
 Note: html version of documentation is not available from official Open Watcom Site. This was rebuild from current OW 1.9 sources with help of Open Watcom 2.0 tools.
 
 * C/C++ Documentation
-    + Open Watcom C/C++ Getting Started ( [html](https://open-watcom.github.io/owp4v1copy-wikidocs/c_readme.html) or [pdf](https://open-watcom.github.io/owp4v1copy-wikidocs/c_readme.pdf) )
+    + Open Watcom C/C++ Getting Started ( [html](docs/c_readme.html) or [pdf](docs/c_readme.pdf) )
     + Open Watcom C/C++ User's Guide ( [html](https://open-watcom.github.io/owp4v1copy-wikidocs/cguide.html) or [pdf](https://open-watcom.github.io/owp4v1copy-wikidocs/cguide.pdf) )
     + Open Watcom C Library Reference ( [html](https://open-watcom.github.io/owp4v1copy-wikidocs/clib.html) or [pdf](https://open-watcom.github.io/owp4v1copy-wikidocs/clib.pdf) )
     + Open Watcom C Language Reference ( [html](https://open-watcom.github.io/owp4v1copy-wikidocs/clr.html) or [pdf](https://open-watcom.github.io/owp4v1copy-wikidocs/clr.pdf) )
