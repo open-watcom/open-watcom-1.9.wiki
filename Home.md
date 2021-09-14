@@ -8,6 +8,6 @@ This Github repository(Wiki) is independent of the official Open Watcom website 
 This Wiki will be updated with information from the original Open Watcom website, if available in any form. Information will be available to Open Watcom users here, even if official Open Watcom site will no longer be available.
 
 Currently available:
-+ [`Open Watcom 1.9 Installers download`](releases)
++ [`Open Watcom 1.9 Installers download`](https://github.com/open-watcom/open-watcom-1.9/releases/tag/ow1.9)
 + [`Open Watcom 1.9 Documentation`](Open-Watcom-1.9-Documentation)
 + [`Developer Documentation`](Developer-Documentation)
