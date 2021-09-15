@@ -28,7 +28,7 @@ Contents
 Language References
 -------------------
 
-+ [ISO C99 Technical Corrigendum 3](http://www.open-std.org/JTC1/SC22/WG14/www/docs/n1256.pdf) (Latest Draft)
++ [ISO C99 Technical Corrigendum 3](https://open-watcom.github.io/open-watcom-1.9/devel/n1256.pdf) (Latest Draft)
 + [The New C Standard: An Economic and Cultural Commentary](https://open-watcom.github.io/open-watcom-1.9/devel/cbook1_0b.pdf) (see also book's [home page](http://www.knosof.co.uk/cbook/cbook.html "http://www.knosof.co.uk/cbook/cbook.html"))
 
 Compiler construction references & tutorials
@@ -37,6 +37,7 @@ Compiler construction references & tutorials
 + [Compiler Construction](http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf) - By Niklaus Wirth, on paper by Addison-Wesley in 1996, [ISBN 0-201-40353-6](http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=0201403536). Other [books](http://www.inf.ethz.ch/personal/wirth/ "http://www.inf.ethz.ch/personal/wirth/") by th
 e same author.
 + [Learning to write a compiler](http://stackoverflow.com/questions/1669/learning-to-write-a-compiler "http://stackoverflow.com/questions/1669/learning-to-write-a-compiler") - A large collection of compiler writing resources on stackoverflow.
++ [Watcom Code Generator Documentation](https://open-watcom.github.io/open-watcom-1.9/devel/cgdoc.html)
 
 Linkers and Loaders
 -------------------
@@ -151,6 +152,7 @@ ABI Documents
 Object and Executable File Formats
 ----------------------------------
 
++ [ELF-32 Object File Format (TIS 1.1)](https://open-watcom.github.io/open-watcom-1.9/devel/elf.pdf)
 + [ELF Specification](https://open-watcom.github.io/open-watcom-1.9/devel/elf12.pdf)
 + [64-bit ELF Specification](https://open-watcom.github.io/open-watcom-1.9/devel/elf-64-gen.pdf)
 + [Solaris Linker and Libraries Guide (good i386/x64/SPARC ELF reference included)](https://open-watcom.github.io/open-watcom-1.9/devel/817-1984.pdf)
@@ -166,6 +168,7 @@ Debugging Information Formats
 -----------------------------
 
 + [DWARF 2.0 Standard](https://open-watcom.github.io/open-watcom-1.9/devel/dwarf20.pdf) - See also the [DWARF FAQ](http://wiki.dwarfstd.org/index.php?title=DWARF_FAQ "http://wiki.dwarfstd.org/index.php?title=DWARF_FAQ")
++ [DWARF 3.0 Debugging Information Format - draft7 011029](https://open-watcom.github.io/open-watcom-1.9/devel/dwarf3-draft7-011029.pdf)
 + [IBM HLL Debugging Information](https://open-watcom.github.io/open-watcom-1.9/devel/ibmhll.html)
 + [CodeView Debugging Information](https://open-watcom.github.io/open-watcom-1.9/devel/CodeView.pdf)
 
@@ -173,92 +176,7 @@ Miscellaneous Documentation
 ---------------------------
 
 + [DPMI 1.0 Specification](https://open-watcom.github.io/open-watcom-1.9/devel/dpmi10.pdf)
++ [DPMI SPECIFICATION 1.0 (text only)](https://open-watcom.github.io/open-watcom-1.9/devel/dpmi1_0.txt)
 + [PostScript Language Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/PostScript-Language-Reference-Manual.pdf)
 + [PostScript Level 2 Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/PostScript-Level-2-Reference-Manual.pdf)
 + [WATCOM Script/GML Tutorial and Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/wgmlref.pdf)
-
-
-
-
-
-# Developer documentation
-+ [`Alpha 21064 and Alpha 21064A Microprocessors`](https://open-watcom.github.io/open-watcom-1.9/devel/21064_64a_hrm.pdf)
-+ [`Alpha 21066 and Alpha 21066A Microprocessors`](https://open-watcom.github.io/open-watcom-1.9/devel/21066_66a_hrm.pdf)
-+ [`Alpha 21164 Microprocessor`](https://open-watcom.github.io/open-watcom-1.9/devel/164_366-600_ref_man.pdf)
-+ [`Alpha 21164 Microprocessor`](https://open-watcom.github.io/open-watcom-1.9/devel/21164_hrm.pdf)
-+ [`Alpha 21264-EV67 Microprocessor`](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev67_hrm.pdf)
-+ [`Alpha 21264-EV68A Microprocessor`](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev68a_hrm.pdf)
-+ [`Alpha 21264-EV68CB and 21264-EV68DC Microprocessor`](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev68cb_ev68dc_hrm.pdf)
-+ [`Alpha 21264-EV6 Microprocessor`](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev6_hrm.pdf)
-+ [`Alpha 21264 Compiler Writer's guide`](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-21264-compiler-writers-guide.pdf)
-+ [`Alpha 21264/21364 Compiler Writer's Guide`](https://open-watcom.github.io/open-watcom-1.9/devel/comp_guide_v2.pdf)
-+ [`Alpha Architecture Reference Manual`](https://open-watcom.github.io/open-watcom-1.9/devel/alpha_arch_ref.pdf)
-+ [`Alpha Architecture Handbook`](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-architecture-handbook.pdf)
-+ [`Alpha Calling Standard`](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-calling-standard.pdf)
-+ [`Alpha NT porting from Intel x86`](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-nt-porting-from-x86.pdf)
-+ [`AMD 3dnow technology manual`](https://open-watcom.github.io/open-watcom-1.9/devel/3dnow-technology-manual.pdf)
-+ [`AMD64 1 - application programming`](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-1-application-programming.pdf)
-+ [`AMD64 2 - system programming`](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-2-system-programming.pdf)
-+ [`AMD64 3 - general-purpose and system instructions`](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-3-general-purpose-and-system-instructions.pdf)
-+ [`AMD64 4 - 128-bit media instructions`](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-4-128-bit-media-instructions.pdf)
-+ [`AMD64 5 - 64-bit media and x87 instructions`](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-5-64-bit-media-and-x87-instructions.pdf)
-+ [`DPMI SPECIFICATION 1.0`](https://open-watcom.github.io/open-watcom-1.9/devel/dpmi10.pdf)
-+ [`DPMI SPECIFICATION 1.0 (text only)`](https://open-watcom.github.io/open-watcom-1.9/devel/dpmi1_0.txt)
-+ [`DWARF 2.0 Debugging Information Format`](https://open-watcom.github.io/open-watcom-1.9/devel/dwarf20.pdf)
-+ [`DWARF 3.0 Debugging Information Format - draft7 011029`](https://open-watcom.github.io/open-watcom-1.9/devel/dwarf3-draft7-011029.pdf)
-+ [`ELF-32 Object File Format (TIS 1.1)`](https://open-watcom.github.io/open-watcom-1.9/devel/elf.pdf)
-+ [`ELF-32 Object File Format (TIS 1.2)`](https://open-watcom.github.io/open-watcom-1.9/devel/elf12.pdf)
-+ [`ELF-64 Object File Format 1.5`](https://open-watcom.github.io/open-watcom-1.9/devel/elf-64-gen.pdf)
-+ [`IBM HLL Debug Info`](https://open-watcom.github.io/open-watcom-1.9/devel/ibmhll.html)
-+ [`IBM OS/2 16/32-BIT OBJECT MODULE FORMAT (OMF) AND LINEAR EXECUTABLE MODULE FORMAT (LX)`](https://open-watcom.github.io/open-watcom-1.9/devel/lxomf.pdf)
-+ [`IEEE-754`](https://open-watcom.github.io/open-watcom-1.9/devel/ieee-754.pdf)
-+ [`IEEE-854`](https://open-watcom.github.io/open-watcom-1.9/devel/ieee-854.pdf)
-+ [`Intel 82078 FLOPPY DISK CONTROLLER`](https://open-watcom.github.io/open-watcom-1.9/devel/29047504.pdf)
-+ [`Intel 8237A-5 DMA CONTROLLER`](https://open-watcom.github.io/open-watcom-1.9/devel/231466.pdf)
-+ [`Intel 82C54 PROGRAMMABLE INTERVAL TIMER`](https://open-watcom.github.io/open-watcom-1.9/devel/82C54.pdf)
-+ [`Intel 8259A-2 INTERRUPT CONTROLLER`](https://open-watcom.github.io/open-watcom-1.9/devel/8259A.pdf)
-+ [`Intel 286 programmers reference manual`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-286-programmers-reference-manual.txt)
-+ [`Intel 287 programmers reference manual`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-287-programmers-reference-manual.txt)
-+ [`Intel 386 programmers reference manual`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-386-programmers-reference-manual.txt)
-+ [`Intel 387 programmers reference manual`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-387-programmers-reference-manual.txt)
-+ [`Intel optimisations manual - P4`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-optimisations-manual-p4.pdf)
-+ [`Intel optimisations manual`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-optimisations-manual.pdf)
-+ [`Intel optimisations reference manual`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-optimisations-reference-manual.pdf)
-+ [`Intel software developers guide volume 1 - Basic Architecture`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-software-developers-guide-volume-1.pdf)
-+ [`Intel software developers guide volume 2 - Instruction Set Reference`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-software-developers-guide-volume-2.pdf)
-+ [`Intel software developers guide volume 3 - System Programming Guide`](https://open-watcom.github.io/open-watcom-1.9/devel/intel-software-developers-guide-volume-3.pdf)
-+ [`Intel Hexadecimal Object File Format Specification Revision A`](https://open-watcom.github.io/open-watcom-1.9/devel/intel_hex.txt)
-+ [`Intel Itanium Architecture Assembly Language`](https://open-watcom.github.io/open-watcom-1.9/devel/itanium_asm_lang.pdf)
-+ [`Intel Itanium ABI`](https://open-watcom.github.io/open-watcom-1.9/devel/ia64abi.pdf)
-+ [`Linker and Libraries Guide (Sun)`](https://open-watcom.github.io/open-watcom-1.9/devel/817-1984.pdf)
-+ [`New Executable format 3.0 (16-bit)`](https://open-watcom.github.io/open-watcom-1.9/devel/exefmt.txt)
-+ [`New Executable format 3.1 (16-bit)`](https://open-watcom.github.io/open-watcom-1.9/devel/exe-win.txt)
-+ [`SYSTEM V ABI Intel 386-4`](https://open-watcom.github.io/open-watcom-1.9/devel/abi386-4.pdf)
-+ [`System V ABI 4.1`](https://open-watcom.github.io/open-watcom-1.9/devel/System-V-ABI-4.1.pdf)
-+ [`ISO C99 Standard - draft n1256`](https://open-watcom.github.io/open-watcom-1.9/devel/n1256.pdf)
-+ [`The New C Standard: An economic and cultural commentary`](https://open-watcom.github.io/open-watcom-1.9/devel/cbook1_0b.pdf)
-+ [`Watcom Code Generator Documentation`](https://open-watcom.github.io/open-watcom-1.9/devel/cgdoc.html)
-+ [`CodeView Microsoft Symbol and Type Information`](https://open-watcom.github.io/open-watcom-1.9/devel/CodeView.pdf)
-+ [`What Every Computer Scientist Should Know About Floating-Point Arithmetic`](https://open-watcom.github.io/open-watcom-1.9/devel/floating_point_math.pdf)
-+ [`MC146818`](https://open-watcom.github.io/open-watcom-1.9/devel/MC146818.pdf)
-+ [`MC6845`](https://open-watcom.github.io/open-watcom-1.9/devel/MC6845.pdf)
-+ [`mipsabi`](https://open-watcom.github.io/open-watcom-1.9/devel/mipsabi.pdf)
-+ [`mipspro n32 abi handbook`](https://open-watcom.github.io/open-watcom-1.9/devel/mipspro-n32-abi-handbook.pdf)
-+ [`OMF Relocatable Object Module Format Specification (TIS 1.1)`](https://open-watcom.github.io/open-watcom-1.9/devel/omf.pdf)
-+ [`PE Microsoft Portable Executable and Common Object File Format Specification Revision 6.0`](https://open-watcom.github.io/open-watcom-1.9/devel/pecoff.pdf)
-+ [`PE file format and MS Symbol and Type Information (TIS 1.0)`](https://open-watcom.github.io/open-watcom-1.9/devel/pe_and_symbols.pdf)
-+ [`PostScript Language Reference Manual`](https://open-watcom.github.io/open-watcom-1.9/devel/PostScript-Language-Reference-Manual.pdf)
-+ [`PostScript Level 2 Reference Manual`](https://open-watcom.github.io/open-watcom-1.9/devel/PostScript-Level-2-Reference-Manual.pdf)
-+ [`powerpc compiler writers guide`](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-compiler-writers-guide.pdf)
-+ [`powerpc programmers reference guide`](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-programmers-reference-guide.pdf)
-+ [`powerpc programming environments`](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-programming-environments.pdf)
-+ [`powerpc svr4 abi`](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-svr4-abi.pdf)
-+ [`processor detection`](https://open-watcom.github.io/open-watcom-1.9/devel/processor-detection.pdf)
-+ [`r10000 microprocessor users manual`](https://open-watcom.github.io/open-watcom-1.9/devel/r10000-microprocessor-users-manual.pdf)
-+ [`r4000 microprocessor users manual`](https://open-watcom.github.io/open-watcom-1.9/devel/r4000-microprocessor-users-manual.pdf)
-+ [`sparc svr4 abi`](https://open-watcom.github.io/open-watcom-1.9/devel/sparc-svr4-abi.pdf)
-+ [`sparcv8`](https://open-watcom.github.io/open-watcom-1.9/devel/sparcv8.pdf)
-+ [`sparcv9`](https://open-watcom.github.io/open-watcom-1.9/devel/sparcv9.pdf)
-+ [`x86_64 svr4 abi`](https://open-watcom.github.io/open-watcom-1.9/devel/x86_64-svr4-abi.pdf)
-
-
