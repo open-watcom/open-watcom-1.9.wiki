@@ -272,7 +272,7 @@ ABI Documents
 
 [System V ABI Version 4.1](https://open-watcom.github.io/open-watcom-1.9/devel/System-V-ABI-4.1.pdf)
 
-[Latest Draft System V ABI](http://www.caldera.com/developers/gabi/latest/contents.html)
+[Latest Draft System V ABI](https://wiki.osdev.org/System_V_ABI)
 
 [386 SVR4 ABI](https://open-watcom.github.io/open-watcom-1.9/devel/abi386-4.pdf)
 
