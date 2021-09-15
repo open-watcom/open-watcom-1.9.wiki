@@ -3,8 +3,7 @@ Developer Documentation
 
 Documentation for developers working on Open Watcom. Some of these documents may also be of interest to application developers. Note that not all of these documents are stored on the Open Watcom server.
 
-Contents
---------
+<details><summary>Table of Contents</summary>
 
 -   [1 Language References](#language-references)
 -   [2 Compiler construction references & tutorials](#compiler-construction-references--tutorials)
@@ -24,6 +23,7 @@ Contents
 -   [8 Object and Executable File Formats](#object-and-executable-file-formats)
 -   [9 Debugging Information Formats](#debugging-information-formats)
 -   [10 Miscellaneous Documentation](#miscellaneous-documentation)
+</details>
 
 Language References
 -------------------
