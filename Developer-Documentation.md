@@ -89,10 +89,8 @@ Documentation for developers working on Open Watcom. Some of these documents may
 Contents
 --------
 
- [hide]
-
 -   [1 Language References](#language-references)
--   [2 Compiler construction references & tutorials](#compiler-construction-references-tutorials)
+-   [2 Compiler construction references & tutorials](#compiler-construction-references--tutorials)
 -   [3 Linkers and Loaders](#linkers-and-loaders)
 -   [4 Processor Architecture Manuals](#processor-architecture-manuals)
     -   [4.1 Alpha AXP](#alpha-axp)
@@ -119,8 +117,6 @@ Language References
 
 [The New C Standard: An Economic and Cultural Commentary](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/cbook1_0b.pdf "http://www.openwatcom.org/ftp/devel/docs/cbook1_0b.pdf") (see also book's [home page](https://web.archive.org/web/20130511071656/http://www.knosof.co.uk/cbook/cbook.html "http://www.knosof.co.uk/cbook/cbook.html"))
 
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=2 "Edit section: Compiler construction references & tutorials")]
-
 Compiler construction references & tutorials
 --------------------------------------------
 
@@ -129,19 +125,13 @@ e same author.
 
 [Learning to write a compiler](https://web.archive.org/web/20130511071656/http://stackoverflow.com/questions/1669/learning-to-write-a-compiler "http://stackoverflow.com/questions/1669/learning-to-write-a-compiler") - A large collection of compiler writing resources on stackoverflow.
 
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=3 "Edit section: Linkers and Loaders")]
-
 Linkers and Loaders
 -------------------
 
 [Linkers and Loaders](https://web.archive.org/web/20130511071656/http://www.iecc.com/linker/ "http://www.iecc.com/linker/") - By John Levine (draft version online), on paper by Morgan-Kaufman in 1999, [ISBN 1-55860-496-0](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=1558604960). See the web site of the [book](https://web.archive.org/web/20130511071656/http://linker.iecc.com/ "http://linker.iecc.com/").
 
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=4 "Edit section: Processor Architecture Manuals")]
-
 Processor Architecture Manuals
 ------------------------------
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=5 "Edit section: Alpha AXP")]
 
 ### Alpha AXP
 
@@ -181,8 +171,6 @@ Note: The documents that used to be on ftp.compaq.com can still be found at:
 
 [Lots of Alpha-related stuff through 1999](https://web.archive.org/web/20130511071656/http://h18002.www1.hp.com/alphaserver/technology/chip-docs.html "http://h18002.www1.hp.com/alphaserver/technology/chip-docs.html")
 
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=6 "Edit section: AMD64")]
-
 ### AMD64
 
 [AMD64 Application Programming](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%201%20-%20application%20programming.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%201%20-%20application%20programming.pdf")
@@ -194,8 +182,6 @@ Note: The documents that used to be on ftp.compaq.com can still be found at:
 [AMD64 128-bit Media Instructions](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%204%20-%20128-bit%20media%20instructions.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%204%20-%20128-bit%20media%20instructions.pdf")
 
 [AMD64 64-bit Media and 80x87 Instructions](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%205%20-%2064-bit%20media%20and%20x87%20instructions.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%205%20-%2064-bit%20media%20and%20x87%20instructions.pdf")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=7 "Edit section: Intel IA-32 (x86)")]
 
 ### Intel IA-32 (x86)
 
@@ -215,8 +201,6 @@ Note: The documents that used to be on ftp.compaq.com can still be found at:
 
 [Intel IA-32 Software Developer's Guide Volume III](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%203.pdf "http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%203.pdf")
 
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=8 "Edit section: Obsolete but useful documents")]
-
 #### Obsolete but useful documents
 
 Note: The following four text files use codepage IBM-437; ASCII graphics will not be correct when viewed using a different codepage.
@@ -229,21 +213,15 @@ Note: The following four text files use codepage IBM-437; ASCII graphics will no
 
 [Intel 80387 Programmer's Reference Manual (1987)](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20387%20programmers%20reference%20manual.txt "http://www.openwatcom.org/ftp/devel/docs/intel%20387%20programmers%20reference%20manual.txt")
 
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=9 "Edit section: Intel Itanium (TM)")]
-
 ### Intel Itanium (TM)
 
 [Intel Itanium(TM) Architecture Assembly Language Reference Guide](https://web.archive.org/web/20130511071656/ftp://download.intel.com/software/opensource/tools/ia-64/asm_lan.pdf "ftp://download.intel.com/software/opensource/tools/ia-64/asm_lan.pdf")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=10 "Edit section: MIPS")]
 
 ### MIPS
 
 [MIPS R4000 Microprocessor User's Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/r4000%20microprocessor%20users%20manual.pdf "http://www.openwatcom.org/ftp/devel/docs/r4000%20microprocessor%20users%20manual.pdf")
 
 [MIPS R10000 Microprocessor User's Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/r10000%20microprocessor%20users%20manual.pdf "http://www.openwatcom.org/ftp/devel/docs/r10000%20microprocessor%20users%20manual.pdf")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=11 "Edit section: PowerPC")]
 
 ### PowerPC
 
@@ -253,15 +231,11 @@ Note: The following four text files use codepage IBM-437; ASCII graphics will no
 
 [PowerPC Compiler Writer's Guide](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/powerpc%20compiler%20writers%20guide.pdf "http://www.openwatcom.org/ftp/devel/docs/powerpc%20compiler%20writers%20guide.pdf")
 
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=12 "Edit section: SPARC")]
-
 ### SPARC
 
 [SPARC V8 Architecture](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/sparcv8.pdf "http://www.openwatcom.org/ftp/devel/docs/sparcv8.pdf")
 
 [SPARC V9 Architecture](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/sparcv9.pdf "http://www.openwatcom.org/ftp/devel/docs/sparcv9.pdf")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=13 "Edit section: Floating-point related documents")]
 
 Floating-point related documents
 --------------------------------
@@ -275,8 +249,6 @@ Floating-point related documents
 [What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/floating_point_math.pdf "http://www.openwatcom.org/ftp/devel/docs/floating_point_math.pdf")
 
 [Why don't my numbers add up? An easier explanation to follow than the article above](https://web.archive.org/web/20130511071656/http://floating-point-gui.de/ "http://floating-point-gui.de/")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=14 "Edit section: PC Hardware Documentation")]
 
 PC Hardware Documentation
 -------------------------
@@ -292,8 +264,6 @@ PC Hardware Documentation
 [Motorola MC146818A RTC and CMOS RAM](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/MC146818.pdf "http://www.openwatcom.org/ftp/devel/docs/MC146818.pdf")
 
 [Motorola MC6845 CRT Controller](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/MC6845.pdf "http://www.openwatcom.org/ftp/devel/docs/MC6845.pdf")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=15 "Edit section: ABI Documents")]
 
 ABI Documents
 -------------
@@ -315,8 +285,6 @@ ABI Documents
 [MIPS n32 ABI Handbook](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/mipspro%20n32%20abi%20handbook.pdf "http://www.openwatcom.org/ftp/devel/docs/mipspro%20n32%20abi%20handbook.pdf")
 
 [Intel Itanium(TM) ABI](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/ia64abi.pdf "http://www.openwatcom.org/ftp/devel/docs/ia64abi.pdf")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=16 "Edit section: Object and Executable File Formats")]
 
 Object and Executable File Formats
 ----------------------------------
@@ -340,8 +308,6 @@ Object and Executable File Formats
 [PE and COFF Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/pecoff.pdf "http://www.openwatcom.org/ftp/devel/docs/pecoff.pdf")
 
 [Intel HEX Format Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel_hex.txt "http://www.openwatcom.org/ftp/devel/docs/intel_hex.txt")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=17 "Edit section: Debugging Information Formats")]
 
 Debugging Information Formats
 -----------------------------
