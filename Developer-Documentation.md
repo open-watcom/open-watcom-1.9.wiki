@@ -1,8 +1,3 @@
-Developer Documentation
-=======================
-
-Documentation for developers working on Open Watcom. Some of these documents may also be of interest to application developers. Note that not all of these documents are stored on the Open Watcom server.
-
 <details><summary>Table of Contents</summary>
 
 -   [1 Language References](#language-references)
@@ -24,6 +19,11 @@ Documentation for developers working on Open Watcom. Some of these documents may
 -   [9 Debugging Information Formats](#debugging-information-formats)
 -   [10 Miscellaneous Documentation](#miscellaneous-documentation)
 </details>
+
+Developer Documentation
+=======================
+
+Documentation for developers working on Open Watcom. Some of these documents may also be of interest to application developers. Note that not all of these documents are stored in this git repository.
 
 Language References
 -------------------
