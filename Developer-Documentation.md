@@ -91,7 +91,7 @@ Contents
 
  [hide]
 
--   [1 Language References](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php/Developer_Documentation#Language_References)
+-   [1 Language References](#language-references)
 -   [2 Compiler construction references & tutorials](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php/Developer_Documentation#Compiler_construction_references_.26_tutorials)
 -   [3 Linkers and Loaders](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php/Developer_Documentation#Linkers_and_Loaders)
 -   [4 Processor Architecture Manuals](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php/Developer_Documentation#Processor_Architecture_Manuals)
@@ -124,7 +124,8 @@ Language References
 Compiler construction references & tutorials
 --------------------------------------------
 
-[Compiler Construction](https://web.archive.org/web/20130511071656/http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf "http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf") - By Niklaus Wirth, on paper by Addison-Wesley in 1996, [ISBN 0-201-40353-6](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=0201403536). Other [books](https://web.archive.org/web/20130511071656/http://www.inf.ethz.ch/personal/wirth/ "http://www.inf.ethz.ch/personal/wirth/") by the same author.
+[Compiler Construction](https://web.archive.org/web/20130511071656/http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf "http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf") - By Niklaus Wirth, on paper by Addison-Wesley in 1996, [ISBN 0-201-40353-6](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=0201403536). Other [books](https://web.archive.org/web/20130511071656/http://www.inf.ethz.ch/personal/wirth/ "http://www.inf.ethz.ch/personal/wirth/") by th
+e same author.
 
 [Learning to write a compiler](https://web.archive.org/web/20130511071656/http://stackoverflow.com/questions/1669/learning-to-write-a-compiler "http://stackoverflow.com/questions/1669/learning-to-write-a-compiler") - A large collection of compiler writing resources on stackoverflow.
 
