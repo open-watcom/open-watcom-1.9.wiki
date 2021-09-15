@@ -20,9 +20,6 @@
 -   [10 Miscellaneous Documentation](#miscellaneous-documentation)
 </details>
 
-Developer Documentation
-=======================
-
 Documentation for developers working on Open Watcom. Some of these documents may also be of interest to application developers. Note that not all of these documents are stored in this git repository.
 
 Language References
