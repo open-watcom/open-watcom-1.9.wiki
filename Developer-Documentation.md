@@ -113,22 +113,22 @@ Contents
 Language References
 -------------------
 
-[ISO C99 Technical Corrigendum 3](https://web.archive.org/web/20130511071656/http://www.open-std.org/JTC1/SC22/WG14/www/docs/n1256.pdf "http://www.open-std.org/JTC1/SC22/WG14/www/docs/n1256.pdf") (Latest Draft)
+[ISO C99 Technical Corrigendum 3](http://www.open-std.org/JTC1/SC22/WG14/www/docs/n1256.pdf) (Latest Draft)
 
-[The New C Standard: An Economic and Cultural Commentary](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/cbook1_0b.pdf "http://www.openwatcom.org/ftp/devel/docs/cbook1_0b.pdf") (see also book's [home page](https://web.archive.org/web/20130511071656/http://www.knosof.co.uk/cbook/cbook.html "http://www.knosof.co.uk/cbook/cbook.html"))
+[The New C Standard: An Economic and Cultural Commentary](https://open-watcom.github.io/open-watcom-1.9/devel/cbook1_0b.pdf) (see also book's [home page](http://www.knosof.co.uk/cbook/cbook.html "http://www.knosof.co.uk/cbook/cbook.html"))
 
 Compiler construction references & tutorials
 --------------------------------------------
 
-[Compiler Construction](https://web.archive.org/web/20130511071656/http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf "http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf") - By Niklaus Wirth, on paper by Addison-Wesley in 1996, [ISBN 0-201-40353-6](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=0201403536). Other [books](https://web.archive.org/web/20130511071656/http://www.inf.ethz.ch/personal/wirth/ "http://www.inf.ethz.ch/personal/wirth/") by th
+[Compiler Construction](http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf) - By Niklaus Wirth, on paper by Addison-Wesley in 1996, [ISBN 0-201-40353-6](http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=0201403536). Other [books](http://www.inf.ethz.ch/personal/wirth/ "http://www.inf.ethz.ch/personal/wirth/") by th
 e same author.
 
-[Learning to write a compiler](https://web.archive.org/web/20130511071656/http://stackoverflow.com/questions/1669/learning-to-write-a-compiler "http://stackoverflow.com/questions/1669/learning-to-write-a-compiler") - A large collection of compiler writing resources on stackoverflow.
+[Learning to write a compiler](http://stackoverflow.com/questions/1669/learning-to-write-a-compiler "http://stackoverflow.com/questions/1669/learning-to-write-a-compiler") - A large collection of compiler writing resources on stackoverflow.
 
 Linkers and Loaders
 -------------------
 
-[Linkers and Loaders](https://web.archive.org/web/20130511071656/http://www.iecc.com/linker/ "http://www.iecc.com/linker/") - By John Levine (draft version online), on paper by Morgan-Kaufman in 1999, [ISBN 1-55860-496-0](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=1558604960). See the web site of the [book](https://web.archive.org/web/20130511071656/http://linker.iecc.com/ "http://linker.iecc.com/").
+[Linkers and Loaders](http://www.iecc.com/linker/ "http://www.iecc.com/linker/") - By John Levine (draft version online), on paper by Morgan-Kaufman in 1999, [ISBN 1-55860-496-0](http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=1558604960). See the web site of the [book](http://linker.iecc.com/ "http://linker.iecc.com/").
 
 Processor Architecture Manuals
 ------------------------------
@@ -137,196 +137,196 @@ Processor Architecture Manuals
 
 Note: The documents that used to be on ftp.compaq.com can still be found at:
 
-[ftp://ftp.uniroma2.it/%7BB/DEC/compaq/products/alphaCPUdocs/archives/](https://web.archive.org/web/20130511071656/ftp://ftp.uniroma2.it/%7BB/DEC/compaq/products/alphaCPUdocs/archives/ "ftp://ftp.uniroma2.it/%7BB/DEC/compaq/products/alphaCPUdocs/archives/")
+[ftp://ftp.uniroma2.it/%7BB/DEC/compaq/products/alphaCPUdocs/archives/](ftp://ftp.uniroma2.it/%7BB/DEC/compaq/products/alphaCPUdocs/archives/)
 
-[Alpha Architecture Handbook](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/alpha%20architecture%20handbook.pdf "http://www.openwatcom.org/ftp/devel/docs/alpha%20architecture%20handbook.pdf")
+[Alpha Architecture Handbook](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-architecture-handbook.pdf)
 
-[Alpha Architecture Handbook, January 2002](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/alpha_arch_ref.pdf "http://www.openwatcom.org/ftp/devel/docs/alpha_arch_ref.pdf")
+[Alpha Architecture Handbook, January 2002](https://open-watcom.github.io/open-watcom-1.9/devel/alpha_arch_ref.pdf)
 
-[Alpha 21264 Compiler Writer's Guide](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/alpha%2021264%20compiler%20writers%20guide.pdf "http://www.openwatcom.org/ftp/devel/docs/alpha%2021264%20compiler%20writers%20guide.pdf")
+[Alpha 21264 Compiler Writer's Guide](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-21264-compiler-writers-guide.pdf)
 
-[Compiler Writer's Guide for the 21264/21364, January 2002](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/comp_guide_v2.pdf "http://www.openwatcom.org/ftp/devel/docs/comp_guide_v2.pdf")
+[Compiler Writer's Guide for the 21264/21364, January 2002](https://open-watcom.github.io/open-watcom-1.9/devel/comp_guide_v2.pdf)
 
-[Alpha Calling Standard](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/alpha%20calling%20standard.pdf "http://www.openwatcom.org/ftp/devel/docs/alpha%20calling%20standard.pdf")
+[Alpha Calling Standard](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-calling-standard.pdf)
 
-[Porting Windows NT programs from x86 to Alpha](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/alpha%20nt%20porting%20from%20x86.pdf "http://www.openwatcom.org/ftp/devel/docs/alpha%20nt%20porting%20from%20x86.pdf")
+[Porting Windows NT programs from x86 to Alpha](https://open-watcom.github.io/open-watcom-1.9/devel/alpha-nt-porting-from-x86.pdf)
 
-[Alpha 21264/EV6 Hardware Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/21264ev6_hrm.pdf "http://www.openwatcom.org/ftp/devel/docs/21264ev6_hrm.pdf")
+[Alpha 21264/EV6 Hardware Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev6_hrm.pdf)
 
-[Alpha 21264/EV67 Microprocessor Hardware Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/21264ev67_hrm.pdf "http://www.openwatcom.org/ftp/devel/docs/21264ev67_hrm.pdf")
+[Alpha 21264/EV67 Microprocessor Hardware Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev67_hrm.pdf)
 
-[Alpha 21264/EV68A Microprocessor Hardware Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/21264ev68a_hrm.pdf "http://www.openwatcom.org/ftp/devel/docs/21264ev68a_hrm.pdf")
+[Alpha 21264/EV68A Microprocessor Hardware Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev68a_hrm.pdf)
 
-[Alpha 21264/EV68CB and 21264/EV68DC Microprocessor Hardware Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/21264ev68cb_ev68dc_hrm.pdf "http://www.openwatcom.org/ftp/devel/docs/21264ev68cb_ev68dc_hrm.pdf")
+[Alpha 21264/EV68CB and 21264/EV68DC Microprocessor Hardware Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/21264ev68cb_ev68dc_hrm.pdf)
 
-[Alpha 21164 Microprocessor Hardware Reference Manual, December 1998](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/164_366-600_ref_man.pdf "http://www.openwatcom.org/ftp/devel/docs/164_366-600_ref_man.pdf")
+[Alpha 21164 Microprocessor Hardware Reference Manual, December 1998](https://open-watcom.github.io/open-watcom-1.9/devel/164_366-600_ref_man.pdf)
 
-[Alpha 21164 Microprocessor Hardware Reference Manual, July 1996](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/21164_hrm.pdf "http://www.openwatcom.org/ftp/devel/docs/21164_hrm.pdf")
+[Alpha 21164 Microprocessor Hardware Reference Manual, July 1996](https://open-watcom.github.io/open-watcom-1.9/devel/21164_hrm.pdf)
 
-[Alpha 21064 and Alpha 21064A Microprocessor Hardware Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/21064_64a_hrm.pdf "http://www.openwatcom.org/ftp/devel/docs/21064_64a_hrm.pdf")
+[Alpha 21064 and Alpha 21064A Microprocessor Hardware Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/21064_64a_hrm.pdf)
 
-[Alpha 21066 and Alpha 21066A Microprocessor Hardware Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/21066_66a_hrm.pdf "http://www.openwatcom.org/ftp/devel/docs/21066_66a_hrm.pdf")
+[Alpha 21066 and Alpha 21066A Microprocessor Hardware Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/21066_66a_hrm.pdf)
 
-[Lots of Alpha-related documentation](https://web.archive.org/web/20130511071656/http://download.majix.org/dec/ "http://download.majix.org/dec/")
+[Lots of Alpha-related documentation](http://download.majix.org/dec/)
 
-[Lots of Alpha-related stuff through 1999](https://web.archive.org/web/20130511071656/http://h18002.www1.hp.com/alphaserver/technology/chip-docs.html "http://h18002.www1.hp.com/alphaserver/technology/chip-docs.html")
+[Lots of Alpha-related stuff through 1999](http://h18002.www1.hp.com/alphaserver/technology/chip-docs.html)
 
 ### AMD64
 
-[AMD64 Application Programming](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%201%20-%20application%20programming.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%201%20-%20application%20programming.pdf")
+[AMD64 Application Programming](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-1-application-programming.pdf)
 
-[AMD64 System Programming](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%202%20-%20system%20programming.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%202%20-%20system%20programming.pdf")
+[AMD64 System Programming](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-2-system-programming.pdf)
 
-[AMD64 General-Purpose and System Instructions](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%203%20-%20general-purpose%20and%20system%20instructions.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%203%20-%20general-purpose%20and%20system%20instructions.pdf")
+[AMD64 General-Purpose and System Instructions](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-3-general-purpose-and-system-instructions.pdf)
 
-[AMD64 128-bit Media Instructions](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%204%20-%20128-bit%20media%20instructions.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%204%20-%20128-bit%20media%20instructions.pdf")
+[AMD64 128-bit Media Instructions](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-4-128-bit-media-instructions.pdf)
 
-[AMD64 64-bit Media and 80x87 Instructions](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/amd64%205%20-%2064-bit%20media%20and%20x87%20instructions.pdf "http://www.openwatcom.org/ftp/devel/docs/amd64%205%20-%2064-bit%20media%20and%20x87%20instructions.pdf")
+[AMD64 64-bit Media and 80x87 Instructions](https://open-watcom.github.io/open-watcom-1.9/devel/amd64-5-64-bit-media-and-x87-instructions.pdf)
 
 ### Intel IA-32 (x86)
 
-[x86 Processor Detection](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/processor%20detection.pdf "http://www.openwatcom.org/ftp/devel/docs/processor%20detection.pdf")
+[x86 Processor Detection](https://open-watcom.github.io/open-watcom-1.9/devel/processor-detection.pdf)
 
-[AMD 3DNow! Technology Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/3dnow%20technology%20manual.pdf "http://www.openwatcom.org/ftp/devel/docs/3dnow%20technology%20manual.pdf")
+[AMD 3DNow! Technology Manual](https://open-watcom.github.io/open-watcom-1.9/devel/3dnow-technology-manual.pdf)
 
-[Intel Optimizations Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20optimisations%20manual.pdf "http://www.openwatcom.org/ftp/devel/docs/intel%20optimisations%20manual.pdf")
+[Intel Optimizations Manual](https://open-watcom.github.io/open-watcom-1.9/devel/intel-optimisations-manual.pdf)
 
-[Intel Pentium 4 Optimizations Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20optimisations%20manual%20-%20p4.pdf "http://www.openwatcom.org/ftp/devel/docs/intel%20optimisations%20manual%20-%20p4.pdf")
+[Intel Pentium 4 Optimizations Manual](https://open-watcom.github.io/open-watcom-1.9/devel/intel-optimisations-manual-p4.pdf)
 
-[Intel Optimizations Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20optimisations%20reference%20manual.pdf "http://www.openwatcom.org/ftp/devel/docs/intel%20optimisations%20reference%20manual.pdf")
+[Intel Optimizations Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/intel-optimisations-reference-manual.pdf)
 
-[Intel IA-32 Software Developer's Guide Volume I](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%201.pdf "http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%201.pdf")
+[Intel IA-32 Software Developer's Guide Volume I](https://open-watcom.github.io/open-watcom-1.9/devel/intel-software-developers-guide-volume-1.pdf)
 
-[Intel IA-32 Software Developer's Guide Volume II](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%202.pdf "http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%202.pdf")
+[Intel IA-32 Software Developer's Guide Volume II](https://open-watcom.github.io/open-watcom-1.9/devel/intel-software-developers-guide-volume-2.pdf)
 
-[Intel IA-32 Software Developer's Guide Volume III](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%203.pdf "http://www.openwatcom.org/ftp/devel/docs/intel%20software%20developers%20guide%20volume%203.pdf")
+[Intel IA-32 Software Developer's Guide Volume III](https://open-watcom.github.io/open-watcom-1.9/devel/intel-software-developers-guide-volume-3.pdf)
 
 #### Obsolete but useful documents
 
 Note: The following four text files use codepage IBM-437; ASCII graphics will not be correct when viewed using a different codepage.
 
-[Intel 80286 Programmer's Reference Manual (1987)](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20286%20programmers%20reference%20manual.txt "http://www.openwatcom.org/ftp/devel/docs/intel%20286%20programmers%20reference%20manual.txt")
+[Intel 80286 Programmer's Reference Manual (1987)](https://open-watcom.github.io/open-watcom-1.9/devel/intel-286-programmers-reference-manual.txt)
 
-[Intel 80287 Programmer's Reference Manual (1987)](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20287%20programmers%20reference%20manual.txt "http://www.openwatcom.org/ftp/devel/docs/intel%20287%20programmers%20reference%20manual.txt")
+[Intel 80287 Programmer's Reference Manual (1987)](https://open-watcom.github.io/open-watcom-1.9/devel/intel-287-programmers-reference-manual.txt)
 
-[Intel 80386 Programmer's Reference Manual (1986)](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20386%20programmers%20reference%20manual.txt "http://www.openwatcom.org/ftp/devel/docs/intel%20386%20programmers%20reference%20manual.txt")
+[Intel 80386 Programmer's Reference Manual (1986)](https://open-watcom.github.io/open-watcom-1.9/devel/intel-386-programmers-reference-manual.txt)
 
-[Intel 80387 Programmer's Reference Manual (1987)](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel%20387%20programmers%20reference%20manual.txt "http://www.openwatcom.org/ftp/devel/docs/intel%20387%20programmers%20reference%20manual.txt")
+[Intel 80387 Programmer's Reference Manual (1987)](https://open-watcom.github.io/open-watcom-1.9/devel/intel-387-programmers-reference-manual.txt)
 
 ### Intel Itanium (TM)
 
-[Intel Itanium(TM) Architecture Assembly Language Reference Guide](https://web.archive.org/web/20130511071656/ftp://download.intel.com/software/opensource/tools/ia-64/asm_lan.pdf "ftp://download.intel.com/software/opensource/tools/ia-64/asm_lan.pdf")
+[Intel Itanium(TM) Architecture Assembly Language Reference Guide](ftp://download.intel.com/software/opensource/tools/ia-64/asm_lan.pdf)
+
+[`Intel Itanium Architecture Assembly Language`](https://open-watcom.github.io/open-watcom-1.9/devel/itanium_asm_lang.pdf)
 
 ### MIPS
 
-[MIPS R4000 Microprocessor User's Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/r4000%20microprocessor%20users%20manual.pdf "http://www.openwatcom.org/ftp/devel/docs/r4000%20microprocessor%20users%20manual.pdf")
+[MIPS R4000 Microprocessor User's Manual](https://open-watcom.github.io/open-watcom-1.9/devel/r4000-microprocessor-users-manual.pdf)
 
-[MIPS R10000 Microprocessor User's Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/r10000%20microprocessor%20users%20manual.pdf "http://www.openwatcom.org/ftp/devel/docs/r10000%20microprocessor%20users%20manual.pdf")
+[MIPS R10000 Microprocessor User's Manual](https://open-watcom.github.io/open-watcom-1.9/devel/r10000-microprocessor-users-manual.pdf)
 
 ### PowerPC
 
-[PowerPC Programmer's Reference Guide](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/powerpc%20programmers%20reference%20guide.pdf "http://www.openwatcom.org/ftp/devel/docs/powerpc%20programmers%20reference%20guide.pdf")
+[PowerPC Programmer's Reference Guide](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-programmers-reference-guide.pdf)
 
-[PowerPC Programming Environments](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/powerpc%20programming%20environments.pdf "http://www.openwatcom.org/ftp/devel/docs/powerpc%20programming%20environments.pdf")
+[PowerPC Programming Environments](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-programming-environments.pdf)
 
-[PowerPC Compiler Writer's Guide](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/powerpc%20compiler%20writers%20guide.pdf "http://www.openwatcom.org/ftp/devel/docs/powerpc%20compiler%20writers%20guide.pdf")
+[PowerPC Compiler Writer's Guide](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-compiler-writers-guide.pdf)
 
 ### SPARC
 
-[SPARC V8 Architecture](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/sparcv8.pdf "http://www.openwatcom.org/ftp/devel/docs/sparcv8.pdf")
+[SPARC V8 Architecture](https://open-watcom.github.io/open-watcom-1.9/devel/sparcv8.pdf)
 
-[SPARC V9 Architecture](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/sparcv9.pdf "http://www.openwatcom.org/ftp/devel/docs/sparcv9.pdf")
+[SPARC V9 Architecture](https://open-watcom.github.io/open-watcom-1.9/devel/sparcv9.pdf)
 
 Floating-point related documents
 --------------------------------
 
-[IEEE 754 - binary floating-point arithmetic](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/ieee-754.pdf "http://www.openwatcom.org/ftp/devel/docs/ieee-754.pdf")
+[IEEE 754 - binary floating-point arithmetic](https://open-watcom.github.io/open-watcom-1.9/devel/ieee-754.pdf)
 
-[IEEE 854 - radix-independent floating-point arithmetic](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/ieee-854.pdf "http://www.openwatcom.org/ftp/devel/docs/ieee-854.pdf")
+[IEEE 854 - radix-independent floating-point arithmetic](https://open-watcom.github.io/open-watcom-1.9/devel/ieee-854.pdf)
 
-[In-progress IEEE 754 revision](https://web.archive.org/web/20130511071656/http://grouper.ieee.org/groups/754/ "http://grouper.ieee.org/groups/754/")
+[In-progress IEEE 754 revision](http://grouper.ieee.org/groups/754/)
 
-[What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/floating_point_math.pdf "http://www.openwatcom.org/ftp/devel/docs/floating_point_math.pdf")
+[What Every Computer Scientist Should Know About Floating-Point Arithmetic](https://open-watcom.github.io/open-watcom-1.9/devel/floating_point_math.pdf)
 
-[Why don't my numbers add up? An easier explanation to follow than the article above](https://web.archive.org/web/20130511071656/http://floating-point-gui.de/ "http://floating-point-gui.de/")
+[Why don't my numbers add up? An easier explanation to follow than the article above](http://floating-point-gui.de/)
 
 PC Hardware Documentation
 -------------------------
 
-[Intel 8959A Programmable Interrupt Controller](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/8259A.pdf "http://www.openwatcom.org/ftp/devel/docs/8259A.pdf")
+[Intel 8959A Programmable Interrupt Controller](https://open-watcom.github.io/open-watcom-1.9/devel/8259A.pdf)
 
-[Intel 8237A Programmable DMA Controller](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/231466.pdf "http://www.openwatcom.org/ftp/devel/docs/231466.pdf")
+[Intel 8237A Programmable DMA Controller](https://open-watcom.github.io/open-watcom-1.9/devel/231466.pdf)
 
-[Intel 82078 Floppy Disk Controller](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/29047504.pdf "http://www.openwatcom.org/ftp/devel/docs/29047504.pdf")
+[Intel 82078 Floppy Disk Controller](https://open-watcom.github.io/open-watcom-1.9/devel/29047504.pdf)
 
-[Intel 82C54 Programmable Interval Timer](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/82C54.pdf "http://www.openwatcom.org/ftp/devel/docs/82C54.pdf")
+[Intel 82C54 Programmable Interval Timer](https://open-watcom.github.io/open-watcom-1.9/devel/82C54.pdf)
 
-[Motorola MC146818A RTC and CMOS RAM](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/MC146818.pdf "http://www.openwatcom.org/ftp/devel/docs/MC146818.pdf")
+[Motorola MC146818A RTC and CMOS RAM](https://open-watcom.github.io/open-watcom-1.9/devel/MC146818.pdf)
 
-[Motorola MC6845 CRT Controller](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/MC6845.pdf "http://www.openwatcom.org/ftp/devel/docs/MC6845.pdf")
+[Motorola MC6845 CRT Controller](https://open-watcom.github.io/open-watcom-1.9/devel/MC6845.pdf)
 
 ABI Documents
 -------------
 
-[System V ABI Version 4.1](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/System%20V%20ABI%204.1.pdf "http://www.openwatcom.org/ftp/devel/docs/System%20V%20ABI%204.1.pdf")
+[System V ABI Version 4.1](https://open-watcom.github.io/open-watcom-1.9/devel/System-V-ABI-4.1.pdf)
 
-[Latest Draft System V ABI](https://web.archive.org/web/20130511071656/http://www.caldera.com/developers/gabi/latest/contents.html "http://www.caldera.com/developers/gabi/latest/contents.html")
+[Latest Draft System V ABI](http://www.caldera.com/developers/gabi/latest/contents.html)
 
-[386 SVR4 ABI](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/abi386-4.pdf "http://www.openwatcom.org/ftp/devel/docs/abi386-4.pdf")
+[386 SVR4 ABI](https://open-watcom.github.io/open-watcom-1.9/devel/abi386-4.pdf)
 
-[PowerPC SVR4 ABI](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/powerpc%20svr4%20abi.pdf "http://www.openwatcom.org/ftp/devel/docs/powerpc%20svr4%20abi.pdf")
+[PowerPC SVR4 ABI](https://open-watcom.github.io/open-watcom-1.9/devel/powerpc-svr4-abi.pdf)
 
-[SPARC SVR4 ABI](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/sparc%20svr4%20abi.pdf "http://www.openwatcom.org/ftp/devel/docs/sparc%20svr4%20abi.pdf")
+[SPARC SVR4 ABI](https://open-watcom.github.io/open-watcom-1.9/devel/sparc-svr4-abi.pdf)
 
-[x86-64 SVR4 ABI](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/x86_64%20svr4%20abi.pdf "http://www.openwatcom.org/ftp/devel/docs/x86_64%20svr4%20abi.pdf")
+[x86-64 SVR4 ABI](https://open-watcom.github.io/open-watcom-1.9/devel/x86_64-svr4-abi.pdf)
 
-[MIPS ABI](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/mipsabi.pdf "http://www.openwatcom.org/ftp/devel/docs/mipsabi.pdf")
+[MIPS ABI](https://open-watcom.github.io/open-watcom-1.9/devel/mipsabi.pdf)
 
-[MIPS n32 ABI Handbook](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/mipspro%20n32%20abi%20handbook.pdf "http://www.openwatcom.org/ftp/devel/docs/mipspro%20n32%20abi%20handbook.pdf")
+[MIPS n32 ABI Handbook](https://open-watcom.github.io/open-watcom-1.9/devel/mipspro-n32-abi-handbook.pdf)
 
-[Intel Itanium(TM) ABI](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/ia64abi.pdf "http://www.openwatcom.org/ftp/devel/docs/ia64abi.pdf")
+[Intel Itanium(TM) ABI](https://open-watcom.github.io/open-watcom-1.9/devel/ia64abi.pdf)
 
 Object and Executable File Formats
 ----------------------------------
 
-[ELF Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/elf12.pdf "http://www.openwatcom.org/ftp/devel/docs/elf12.pdf")
+[ELF Specification](https://open-watcom.github.io/open-watcom-1.9/devel/elf12.pdf)
 
-[64-bit ELF Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/elf-64-gen.pdf "http://www.openwatcom.org/ftp/devel/docs/elf-64-gen.pdf")
+[64-bit ELF Specification](https://open-watcom.github.io/open-watcom-1.9/devel/elf-64-gen.pdf)
 
-[Solaris Linker and Libraries Guide (good i386/x64/SPARC ELF reference included)](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/817-1984.pdf "http://www.openwatcom.org/ftp/devel/docs/817-1984.pdf")
+[Solaris Linker and Libraries Guide (good i386/x64/SPARC ELF reference included)](https://open-watcom.github.io/open-watcom-1.9/devel/817-1984.pdf)
 
-[TIS Object Module Format (OMF) Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/omf.pdf "http://www.openwatcom.org/ftp/devel/docs/omf.pdf")
+[TIS Object Module Format (OMF) Specification](https://open-watcom.github.io/open-watcom-1.9/devel/omf.pdf)
 
-[Microsoft New Executable (NE) Specification, Windows 3.0 variety](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/exefmt.txt "http://www.openwatcom.org/ftp/devel/docs/exefmt.txt")
+[Microsoft New Executable (NE) Specification, Windows 3.0 variety](https://open-watcom.github.io/open-watcom-1.9/devel/exefmt.txt)
 
-[Microsoft New Executable (NE) Specification, Windows 3.1 variety](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/exe-win.txt "http://www.openwatcom.org/ftp/devel/docs/exe-win.txt")
+[Microsoft New Executable (NE) Specification, Windows 3.1 variety](https://open-watcom.github.io/open-watcom-1.9/devel/exe-win.txt)
 
-[IBM Linear Executable (LX) and OMF Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/lxomf.pdf "http://www.openwatcom.org/ftp/devel/docs/lxomf.pdf")
+[IBM Linear Executable (LX) and OMF Specification](https://open-watcom.github.io/open-watcom-1.9/devel/lxomf.pdf)
 
-[Windows Formats (PE and symbols) Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/pe_and_symbols.pdf "http://www.openwatcom.org/ftp/devel/docs/pe_and_symbols.pdf")
+[Windows Formats (PE and symbols) Specification](https://open-watcom.github.io/open-watcom-1.9/devel/pe_and_symbols.pdf)
 
-[PE and COFF Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/pecoff.pdf "http://www.openwatcom.org/ftp/devel/docs/pecoff.pdf")
+[PE and COFF Specification](https://open-watcom.github.io/open-watcom-1.9/devel/pecoff.pdf)
 
-[Intel HEX Format Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/intel_hex.txt "http://www.openwatcom.org/ftp/devel/docs/intel_hex.txt")
+[Intel HEX Format Specification](https://open-watcom.github.io/open-watcom-1.9/devel/intel_hex.txt)
 
 Debugging Information Formats
 -----------------------------
 
-[DWARF 2.0 Standard](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/dwarf20.pdf "http://www.openwatcom.org/ftp/devel/docs/dwarf20.pdf") - See also the [DWARF FAQ](https://web.archive.org/web/20130511071656/http://wiki.dwarfstd.org/index.php?title=DWARF_FAQ "http://wiki.dwarfstd.org/index.php?title=DWARF_FAQ")
+[DWARF 2.0 Standard](https://open-watcom.github.io/open-watcom-1.9/devel/dwarf20.pdf) - See also the [DWARF FAQ](http://wiki.dwarfstd.org/index.php?title=DWARF_FAQ "http://wiki.dwarfstd.org/index.php?title=DWARF_FAQ")
 
-[IBM HLL Debugging Information](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/ibmhll.html "http://www.openwatcom.org/ftp/devel/docs/ibmhll.html")
+[IBM HLL Debugging Information](https://open-watcom.github.io/open-watcom-1.9/devel/ibmhll.html)
 
-[CodeView Debugging Information](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/CodeView.pdf "http://www.openwatcom.org/ftp/devel/docs/CodeView.pdf")
-
-[[edit](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/index.php?title=Developer_Documentation&action=edit&section=18 "Edit section: Miscellaneous Documentation")]
+[CodeView Debugging Information](https://open-watcom.github.io/open-watcom-1.9/devel/CodeView.pdf)
 
 Miscellaneous Documentation
 ---------------------------
 
-[DPMI 1.0 Specification](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/dpmi10.pdf "http://www.openwatcom.org/ftp/devel/docs/dpmi10.pdf")
+[DPMI 1.0 Specification](https://open-watcom.github.io/open-watcom-1.9/devel/dpmi10.pdf)
 
-[PostScript Language Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/PostScript%20Language%20Reference%20Manual.pdf "http://www.openwatcom.org/ftp/devel/docs/PostScript%20Language%20Reference%20Manual.pdf")
+[PostScript Language Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/PostScript-Language-Reference-Manual.pdf)
 
-[PostScript Level 2 Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/devel/docs/PostScript%20Level%202%20Reference%20Manual.pdf "http://www.openwatcom.org/ftp/devel/docs/PostScript%20Level%202%20Reference%20Manual.pdf")
+[PostScript Level 2 Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/PostScript-Level-2-Reference-Manual.pdf)
 
-[WATCOM Script/GML Tutorial and Reference Manual](https://web.archive.org/web/20130511071656/http://www.openwatcom.org/ftp/manuals/wgmlref.pdf "http://www.openwatcom.org/ftp/manuals/wgmlref.pdf")
+[WATCOM Script/GML Tutorial and Reference Manual](https://open-watcom.github.io/open-watcom-1.9/devel/wgmlref.pdf)
