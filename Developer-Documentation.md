@@ -215,9 +215,7 @@ Note: The following four text files use codepage IBM-437; ASCII graphics will no
 
 ### Intel Itanium (TM)
 
-[Intel Itanium(TM) Architecture Assembly Language Reference Guide](ftp://download.intel.com/software/opensource/tools/ia-64/asm_lan.pdf)
-
-[`Intel Itanium Architecture Assembly Language`](https://open-watcom.github.io/open-watcom-1.9/devel/itanium_asm_lang.pdf)
+[Intel Itanium(TM) Architecture Assembly Language Reference Guide](https://open-watcom.github.io/open-watcom-1.9/devel/itanium_asm_lang.pdf)
 
 ### MIPS
 
