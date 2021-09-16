@@ -26,20 +26,19 @@ Language References
 -------------------
 
 + [ISO C99 Technical Corrigendum 3](https://open-watcom.github.io/open-watcom-1.9/devel/n1256.pdf) (Latest Draft)
-+ [The New C Standard: An Economic and Cultural Commentary](https://open-watcom.github.io/open-watcom-1.9/devel/cbook1_0b.pdf) (see also book's [home page](http://www.knosof.co.uk/cbook/cbook.html "http://www.knosof.co.uk/cbook/cbook.html"))
++ [The New C Standard: An Economic and Cultural Commentary](https://open-watcom.github.io/open-watcom-1.9/devel/cbook1_0b.pdf) (see also book's [home page](http://www.knosof.co.uk/cbook/cbook.html))
 
 Compiler construction references & tutorials
 --------------------------------------------
 
-+ [Compiler Construction](http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf) - By Niklaus Wirth, on paper by Addison-Wesley in 1996, [ISBN 0-201-40353-6](http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=0201403536). Other [books](http://www.inf.ethz.ch/personal/wirth/ "http://www.inf.ethz.ch/personal/wirth/") by th
-e same author.
++ [Compiler Construction](http://www.oberon.ethz.ch/WirthPubl/CBEAll.pdf) - By Niklaus Wirth, on paper by Addison-Wesley in 1996, [ISBN 0-201-40353-6](#book-sources&isbn=0201403536). Other [books](http://www.inf.ethz.ch/personal/wirth/) by the same author.
 + [Learning to write a compiler](http://stackoverflow.com/questions/1669/learning-to-write-a-compiler "http://stackoverflow.com/questions/1669/learning-to-write-a-compiler") - A large collection of compiler writing resources on stackoverflow.
 + [Watcom Code Generator Documentation](https://open-watcom.github.io/open-watcom-1.9/devel/cgdoc.html)
 
 Linkers and Loaders
 -------------------
 
-+ [Linkers and Loaders](http://www.iecc.com/linker/ "http://www.iecc.com/linker/") - By John Levine (draft version online), on paper by Morgan-Kaufman in 1999, [ISBN 1-55860-496-0](http://www.openwatcom.org/index.php?title=Special:Booksources&isbn=1558604960). See the web site of the [book](http://linker.iecc.com/ "http://linker.iecc.com/").
++ [Linkers and Loaders](http://www.iecc.com/linker/) - By John Levine (draft version online), on paper by Morgan-Kaufman in 1999, [ISBN 1-55860-496-0](#book-sources&isbn=1558604960). See the web site of the [book](http://linker.iecc.com/).
 
 Processor Architecture Manuals
 ------------------------------
