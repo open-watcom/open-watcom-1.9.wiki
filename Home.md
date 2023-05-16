@@ -11,5 +11,5 @@ Currently available:
 + [`Open Watcom 1.0-1.9 Installers and Watcom 11.0c download`](https://github.com/open-watcom/open-watcom-1.9/releases)
 + [`Open Watcom 1.9 Documentation`](Open-Watcom-1.9-Documentation)
 + [`Open Watcom 1.9 Installer problem`](Developer-Documentation)
-+ [`Developer Documentation`](Developer-Documentation)
++ [`Developer Documentation`](Open-Watcom-1.9-Installer-problem)
 + [Open Watcom 2.0 Wiki](https://github.com/open-watcom/open-watcom-v2/wiki)
